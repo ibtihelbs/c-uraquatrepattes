@@ -32,7 +32,7 @@ export function Header({ settings }: { settings: SiteSettings | null }) {
             className="rounded-full"
           />
           <span className="font-headline text-lg tracking-wide text-marine hidden sm:block">
-            Cabinet Veterinaire Hammam Chatt
+            Coeur à Quatre Pattes
           </span>
         </a>
 
