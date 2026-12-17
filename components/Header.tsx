@@ -26,7 +26,7 @@ export function Header({ settings }: { settings: SiteSettings | null }) {
         <a href="#home" className="flex items-center gap-2 shrink-0">
           <Image
             src={logoUrl}
-            alt={settings?.logo?.alt || "Logo PET VET"}
+            alt={settings?.logo?.alt || "Logo"}
             width={44}
             height={44}
             className="rounded-full"
