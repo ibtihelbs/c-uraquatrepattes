@@ -1,19 +1,19 @@
 import Image from "next/image";
 import type { SiteSettings } from "@/types/sanity";
 
-const PHONE = "29 302 496";
-const PHONE_CLEAN = "29302496";
-const EMAIL = "maherhmimida@gmail.com";
-const MAPS_URL = "https://maps.app.goo.gl/NKaqPQvDzThDrmvh8";
+const PHONE = "54 133 918";
+const PHONE_CLEAN = "54133918";
+const EMAIL = "khaoulasamet3@gmail.com";
+const MAPS_URL = "https://maps.app.goo.gl/WecVheEEjwUuQGeL6";
 
 const HOURS = [
-  { day: "Lundi", hours: "24h/24" },
-  { day: "Mardi", hours: "24h/24" },
-  { day: "Mercredi", hours: "24h/24" },
-  { day: "Jeudi", hours: "24h/24" },
-  { day: "Vendredi", hours: "24h/24" },
-  { day: "Samedi", hours: "10h00 – 18h30" },
-  { day: "Dimanche", hours: "10h00 – 14h00" },
+  { day: "Lundi", hours: "09:00-18:00" },
+  { day: "Mardi", hours: "09:00-18:00" },
+  { day: "Mercredi", hours: "09:00-18:00" },
+  { day: "Jeudi", hours: "09:00-18:00" },
+  { day: "Vendredi", hours: "09:00-18:00" },
+  { day: "Samedi", hours: "09:00 – 13:00" },
+  { day: "Dimanche", hours: "00:00-00:00" },
 ];
 
 export function Contact({ settings }: { settings: SiteSettings | null }) {
