@@ -1,35 +1,35 @@
 {
-  "business": "PET VET - Clinique Vétérinaire",
+  "business": "Cabinet Vétérinaire à Hammam-Chatt | coeur à quatre pattes",
   "averageRating": 4.5,
   "totalReviews": 25,
-  "googlePlaceUrl": "https://www.google.com/maps/place/PET+VET+-+Clinique+Vétérinaire",
+  "googlePlaceUrl": "google.com/maps?udm&fvr=1&pvq=Cg0vZy8xMWZ5emN2NHMyIhAKCnZldCBoYW1tZW0QAhgDiQHGxf4Qa0j0Kg&lqi=Cgp2ZXQgaGFtbWVtSIKm9OX3rYCACFoYEAAQARgAGAEiCnZldCBoYW1tZW0yAmZykgEMdmV0ZXJpbmFyaWFumgFEQ2k5RFFVbFJRVU52WkVOb2RIbGpSamx2VDJwb2VHUjZaSFpaTTJkNlpIcHNiMVpxUmxCalJrWjVaVmR3TWs5WVl4QUL6AQQIABA2&vet=10CAAQoqAOahcKEwjAyc7lhtqYAxUAAAAAHQAAAAAQCg..i&cs=1&um=1&ie=UTF-8&fb=1&gl=tn&sa=X&ftid=0x12fd4ed756eeed93:0x2af4486b10fec5c6",
   "reviews": [
     {
       "id": "1",
-      "name": "Nour El Houda Lajmi",
-      "suburb": "Hammam-Lif",
-      "date": "2025-04-15",
+      "name": "Atef Hentati",
+      "suburb": "Hammam Chatt",
+      "date": "2026-09-17",
       "rating": 5,
-      "quote": "J'ai eu une expérience formidable ! Le personnel m'a mise à l'aise dès mon arrivée. J'apprécie vraiment qu'ils allient expertise et prix abordables. Il est clair qu'ils se soucient sincèrement des animaux. Merci pour cet excellent service 🌸",
-      "avatar": "https://lh3.googleusercontent.com/a-/ALV-UjVjY0q7nizP4i92-l-2fzvm-qfR1g2kJO1-FSHCpvwhiGIcjQ0=s128-c-rp-mo-br100"
+      "quote": "A huge thank you to our vet for her professionalism, availability, and especially for her care and kindness towards our cat, Mimi. 🐱❤️ She's a very attentive, gentle, and compassionate vet who truly takes the time to care for the animal.",
+      "avatar": "https://lh3.googleusercontent.com/a/ACg8ocJ12O4jMQT7yYSTADDjaH64mJp-kDmSdSP9KkxXVpN-xcA3rQ=w70-h70-p-rp-mo-br100"
     },
     {
       "id": "2",
-      "name": "Saidane Yosr",
-      "suburb": "Hammam-Lif",
-      "date": "2023-06-10",
+      "name": "nour bourguiba",
+      "suburb": "Hammam Chatt",
+      "date": "2026-08-17",
       "rating": 5,
-      "quote": "Excellent vétérinaire. Merci beaucoup pour votre disponibilité et surtout votre efficacité.",
-      "avatar": "https://lh3.googleusercontent.com/a/ACg8ocLGPJmlgeCmC_j5krPmyRpnILAlMaCFAAxHttYMqULSjdqK-Q=s128-c-rp-mo-br100"
+      "quote": "An exceptional veterinarian! Very gentle, professional, and passionate. Thank you for your excellent work.",
+      "avatar": "https://lh3.googleusercontent.com/a/ACg8ocJUfWaXvIPeIFspplL0sujR5-1nZG8VseSzkAdRLHLadd2ulKs=w90-h90-p-rp-mo-br100"
     },
     {
       "id": "3",
-      "name": "Ahmed Ben Med",
-      "suburb": "Local Guide Google",
-      "date": "2022-03-20",
+      "name": "Rami Salhi",
+      "suburb": "Hammam Chatt",
+      "date": "2025-12-17",
       "rating": 5,
-      "quote": "Les personnes y sont très accueillantes et professionnelles.",
-      "avatar": "https://lh3.googleusercontent.com/a-/ALV-UjX6CecO6rplLPV_6Fbego4hz0EqxOIfzZtCseXPxZTNVUEPyQcZtQ=s128-c-rp-mo-ba12-br100"
+      "quote": "Thank you from the bottom of my heart for saving my little companion. Your dedication and love for animals make you an exceptional veterinarian.",
+      "avatar": "https://lh3.googleusercontent.com/a-/ALV-UjVTGHZGlb2YxBra7WKLcst7DS9vxsw5_P7bYO5I7FHJ0Rt7OdaM=w90-h90-p-rp-mo-br100"
     }
   ]
 }

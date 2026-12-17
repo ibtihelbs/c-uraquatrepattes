@@ -23,7 +23,10 @@ export async function generateMetadata(): Promise<Metadata> {
     metadataBase: new URL(
       process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000",
     ),
-    title: seo?.metaTitle || settings?.heroTitle || "PetVet Landscaping",
+    title:
+      seo?.metaTitle ||
+      settings?.heroTitle ||
+      "Cabinet Veterinaire Hammam Chatt ",
     description: seo?.metaDescription || settings?.heroDescription,
     keywords: seo?.metaKeywords,
     alternates: {
@@ -33,7 +36,7 @@ export async function generateMetadata(): Promise<Metadata> {
       title: seo?.ogTitle || seo?.metaTitle,
       description: seo?.ogDescription || seo?.metaDescription,
       url: process.env.NEXT_PUBLIC_SITE_URL,
-      siteName: settings?.businessName || "PetVet",
+      siteName: settings?.businessName || "Cabinet Veterinaire Hammam Chatt",
       type: "website",
     },
     twitter: {

@@ -18,7 +18,7 @@ export function Footer({ settings }: { settings: SiteSettings | null }) {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16 grid sm:grid-cols-2 lg:grid-cols-4 gap-10">
         <div>
           <h3 className="font-headline text-lg mb-4">
-            {settings?.businessName || "PetVet"}
+            {settings?.businessName || "Cabinet Veterinaire Hammam Chatt"}
           </h3>
           {settings?.contactPhone && (
             <div className="flex items-center gap-2 mb-1">
@@ -65,7 +65,7 @@ export function Footer({ settings }: { settings: SiteSettings | null }) {
         <div className="relative h-full w-full">
           <Image
             src="/assets/petillusration/pets19PNG.png"
-            alt="PetVet Logo"
+            alt="Cabinet Veterinaire Hammam Chatt Logo"
             fill
           />
         </div>

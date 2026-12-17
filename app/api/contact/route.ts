@@ -108,7 +108,7 @@ export async function POST(request: Request) {
           <p style="white-space: pre-wrap; line-height: 1.6; color: #333;">${message}</p>
           <hr style="margin: 24px 0; border: none; border-top: 1px solid #E5E5E5;" />
           <p style="font-size: 12px; color: #999;">
-            Ce message a été envoyé depuis le formulaire de contact de petvet.tn
+            Ce message a été envoyé depuis le formulaire de contact de Cabinet Veterinaire Hammam Chatt.tn
           </p>
         </div>
       `,

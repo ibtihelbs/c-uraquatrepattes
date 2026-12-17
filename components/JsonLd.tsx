@@ -26,7 +26,9 @@ export function JsonLd({
   const localBusiness = {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
-    name: settings.businessName || "PetVet Landscaping & Maintenance",
+    name:
+      settings.businessName ||
+      "Cabinet Veterinaire Hammam Chatt Landscaping & Maintenance",
     description: settings.businessDescription,
     url: siteUrl,
     telephone: settings.contactPhone,
