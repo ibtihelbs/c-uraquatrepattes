@@ -121,7 +121,8 @@ export function Contact({ settings }: { settings: SiteSettings | null }) {
             </div>
             <h3 className="font-headline text-lg text-marine mb-1">Adresse</h3>
             <p className="text-ink/60 text-sm mb-4">
-              04 Rue Salah Mehdi, Hammam-Lif 2050
+              16 ,avenue de la liberté Hammam chott , Hammam Chott, Tunisia,
+              1164
             </p>
             <p className="font-semibold text-marine text-sm group-hover:text-terracotta transition-colors">
               Voir sur Google Maps →
