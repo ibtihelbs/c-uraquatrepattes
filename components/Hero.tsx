@@ -12,6 +12,11 @@ export function Hero({ settings }: { settings: SiteSettings | null }) {
     <section id="home" className="relative">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12 lg:py-20 grid lg:grid-cols-2 gap-10 items-center">
         <div>
+          {settings?.heroSubtitle && (
+            <p className="text-xs font-semibold capitalize bg-wine  tracking-wide rounded-full p-2 text-terracotta mb-4">
+              {settings.heroSubtitle}
+            </p>
+          )}
           <h1 className="uppercase text-[clamp(36px,6vw,48px)] leading-none tracking-tight text-marine mb-6">
             {settings?.heroTitle ||
               "Quand votre animal a besoin d'aide, chaque minute compte."}
