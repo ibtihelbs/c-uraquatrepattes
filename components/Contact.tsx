@@ -98,14 +98,14 @@ export function Contact({ settings }: { settings: SiteSettings | null }) {
                   href={`tel:+216${PHONE_CLEAN}`}
                   className="group rounded-brand bg-white p-2 shadow-sm hover:shadow-md transition-shadow text-center flex justify-between items-center"
                 >
-                  <div className="rounded-full bg-terracotta/10 flex items-center justify-center mb-4 group-hover:bg-terracotta/20 transition-colors">
+                  <div className="rounded-full bg-terracotta/10 flex items-center justify-center  group-hover:bg-terracotta/20 transition-colors">
                     <IconPhone stroke={2} color="#145345" />
-                    <h3 className="font-headline text-lg text-marine ">
+                    <h3 className="font-headline text-sm text-marine">
                       Téléphone
                     </h3>
                   </div>
 
-                  <p className="font-semibold text-marine text-lg group-hover:text-terracotta transition-colors">
+                  <p className="font-semibold text-marine text-sm group-hover:text-terracotta transition-colors">
                     {settings?.contactPhone || PHONE}
                   </p>
                 </a>
@@ -115,9 +115,9 @@ export function Contact({ settings }: { settings: SiteSettings | null }) {
                   href={`mailto:${EMAIL}`}
                   className="group rounded-brand flex justify-between  gap-1 p-2 bg-white  shadow-sm hover:shadow-md transition-shadow text-center   items-center"
                 >
-                  <div className=" rounded-full bg-terracotta/10 flex items-center gap-2 mb-4 group-hover:bg-terracotta/20 transition-colors">
+                  <div className=" rounded-full bg-terracotta/10 flex items-center gap-2  group-hover:bg-terracotta/20 transition-colors">
                     <IconMail stroke={2} color="#145345" />
-                    <h3 className="font-headline text-lg text-marine">Email</h3>
+                    <h3 className="font-headline text-sm text-marine">Email</h3>
                   </div>
                   <p className="font-semibold text-marine text-sm break-all group-hover:text-terracotta transition-colors">
                     {EMAIL}
