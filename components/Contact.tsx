@@ -164,11 +164,11 @@ export function Contact({ settings }: { settings: SiteSettings | null }) {
                 return (
                   <div
                     key={h.day}
-                    className={`rounded-brand p-3 text-center flex justify-between ${
+                    className={`rounded-brand py-3 px-4 text-center flex justify-between items-center ${
                       isAllDay ? "bg-terracotta/20" : "bg-almond/10"
                     }`}
                   >
-                    <p className="text-xs uppercase tracking-wide opacity-80 mb-1">
+                    <p className="text-xs uppercase tracking-wide opacity-80">
                       {h.day}
                     </p>
                     <p
@@ -181,16 +181,6 @@ export function Contact({ settings }: { settings: SiteSettings | null }) {
                   </div>
                 );
               })}
-            </div>
-
-            <div className="flex items-center gap-3 text-sm opacity-90">
-              <span className="inline-flex items-center gap-2 rounded-full bg-terracotta/30 px-3 py-1">
-                <span className="w-2 h-2 rounded-full bg-terracotta animate-pulse" />
-                Urgences 24h/24
-              </span>
-              <span className="hidden sm:inline">
-                Appelez le {PHONE} à tout moment
-              </span>
             </div>
           </div>
         </div>
