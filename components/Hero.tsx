@@ -2,7 +2,7 @@ import Image from "next/image";
 import { heroImageFallback } from "@/lib/imageFallback";
 import { urlFor } from "@/sanity/image";
 import type { SiteSettings } from "@/types/sanity";
-import PhoneIcon from "./PhoneIcon";
+import { IconPhone } from "@tabler/icons-react";
 export function Hero({ settings }: { settings: SiteSettings | null }) {
   const heroUrl =
     urlFor(settings?.heroImage?.asset)?.width(1400).url() || heroImageFallback;
@@ -59,20 +59,20 @@ export function Hero({ settings }: { settings: SiteSettings | null }) {
 
       {/* Barre CTA mobile sticky — pattern le plus convertissant sur mobile */}
       {phone && (
-        <div className="fixed bottom-0 inset-x-0 z-40 md:hidden bg-marine flex">
+        <div className="fixed bottom-0 inset-x-0 z-40 md:hidden  bg-marine  ">
           <a
             href={`tel:${phone.replace(/\s+/g, "")}`}
-            className="flex-1 text-center py-3.5 text-almond font-semibold text-sm border-r border-almond/20"
+            className="flex gap-2 items-center justify-center  py-3.5 text-almond font-semibold text-sm border-r border-almond/20"
           >
-            <PhoneIcon />
-            Appeler
+            <IconPhone stroke={2} color="#ffffff" />
+            <span>Appeler</span>
           </a>
-          {/* <a
+          <a
             href="#contact"
             className="hidden sm:inline-flex items-center rounded-brand bg-terracotta px-5 py-2.5 text-sm font-semibold text-marine hover:bg-terracotta-75 transition-colors"
           >
             Prendre rendez-vous
-          </a>*/}
+          </a>
         </div>
       )}
     </section>

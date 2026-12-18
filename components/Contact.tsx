@@ -30,8 +30,8 @@ export function Contact({ settings }: { settings: SiteSettings | null }) {
               "Une question, une urgence, ou une simple visite ? Contactez-nous à tout moment."}
           </p>
         </div>
-        <div className="grid md:grid-cols-5 gap-8">
-          <div className="col-span-2">
+        <div className="md:grid md:grid-cols-5 md:gap-x-8 ">
+          <div className="col-span-2 mb-2 md:mb-0">
             <Image
               src={facadeImage}
               alt={settings?.facadeImage?.alt || "Contact"}
