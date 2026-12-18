@@ -29,6 +29,14 @@ export function Benefits({
       </div>
 
       <div className="grid md:grid-cols-3 gap-6">
+        <div className="relative bg-sand rounded-brand p-8">
+          <Image
+            src="/assets/petillusration/pets28PNG.png"
+            alt="Pets"
+            fill
+            className="object-contain"
+          />
+        </div>
         {benefits.map((benefit, i) => (
           <div
             key={benefit._id}

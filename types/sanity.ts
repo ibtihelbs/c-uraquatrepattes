@@ -45,7 +45,8 @@ export interface SiteSettings {
   contactEmail?: string;
   address?: string;
   socialLinks?: SocialLink[];
-
+  facadeImage?: ImageWithAlt;
+  maplink?: string;
   // Section headings
   problemHeading?: string; // ← NOUVEAU
   servicesHeading?: string;

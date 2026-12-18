@@ -1,4 +1,4 @@
-import { sanityClient } from './client'
+import { sanityClient } from "./client";
 import type {
   SiteSettings,
   Service,
@@ -7,10 +7,10 @@ import type {
   Benefit,
   ProcessStep,
   Faq,
-} from '@/types/sanity'
+} from "@/types/sanity";
 
 // Shared fragment for the reusable imageWithAlt object
-const imageFragment = `{ asset, alt }`
+const imageFragment = `{ asset, alt }`;
 
 /**
  * Wraps a Sanity fetch so a network hiccup or misconfigured project ID
@@ -18,12 +18,23 @@ const imageFragment = `{ asset, alt }`
  * crashing page rendering or the build. Components already handle
  * empty/missing data by falling back to local placeholder content.
  */
-async function safeFetch<T>(query: string, fallback: T, tag: string): Promise<T> {
+async function safeFetch<T>(
+  query: string,
+  fallback: T,
+  tag: string,
+): Promise<T> {
   try {
-    return await sanityClient.fetch<T>(query, {}, { next: { revalidate: 60, tags: [tag] } })
+    return await sanityClient.fetch<T>(
+      query,
+      {},
+      { next: { revalidate: 60, tags: [tag] } },
+    );
   } catch (err) {
-    console.warn(`[sanity] Failed to fetch "${tag}", using fallback. Reason:`, err instanceof Error ? err.message : err)
-    return fallback
+    console.warn(
+      `[sanity] Failed to fetch "${tag}", using fallback. Reason:`,
+      err instanceof Error ? err.message : err,
+    );
+    return fallback;
   }
 }
 
@@ -45,6 +56,8 @@ export async function getSiteSettings(): Promise<SiteSettings | null> {
       serviceAreas,
       contactPhone,
       contactEmail,
+      maplink,
+      facadeImage,
       address,
       socialLinks,
       servicesHeading,
@@ -67,8 +80,8 @@ export async function getSiteSettings(): Promise<SiteSettings | null> {
       seo
     }`,
     null,
-    'siteSettings'
-  )
+    "siteSettings",
+  );
 }
 
 export async function getServices(): Promise<Service[]> {
@@ -77,8 +90,8 @@ export async function getServices(): Promise<Service[]> {
       _id, title, slug, image ${imageFragment}, description, order
     }`,
     [],
-    'service'
-  )
+    "service",
+  );
 }
 
 export async function getProjects(): Promise<Project[]> {
@@ -90,8 +103,8 @@ export async function getProjects(): Promise<Project[]> {
       beforeDescription, afterDescription, featured, completedDate
     }`,
     [],
-    'project'
-  )
+    "project",
+  );
 }
 
 export async function getTestimonials(): Promise<Testimonial[]> {
@@ -100,8 +113,8 @@ export async function getTestimonials(): Promise<Testimonial[]> {
       _id, name, suburb, quote, rating, avatar ${imageFragment}, date
     }`,
     [],
-    'testimonial'
-  )
+    "testimonial",
+  );
 }
 
 export async function getBenefits(): Promise<Benefit[]> {
@@ -110,8 +123,8 @@ export async function getBenefits(): Promise<Benefit[]> {
       _id, title, description, order
     }`,
     [],
-    'benefit'
-  )
+    "benefit",
+  );
 }
 
 export async function getProcessSteps(): Promise<ProcessStep[]> {
@@ -120,8 +133,8 @@ export async function getProcessSteps(): Promise<ProcessStep[]> {
       _id, stepNumber, title, description
     }`,
     [],
-    'processStep'
-  )
+    "processStep",
+  );
 }
 
 export async function getFaqs(): Promise<Faq[]> {
@@ -130,6 +143,6 @@ export async function getFaqs(): Promise<Faq[]> {
       _id, question, answer, category, order
     }`,
     [],
-    'faq'
-  )
+    "faq",
+  );
 }
