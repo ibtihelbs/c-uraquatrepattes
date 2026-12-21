@@ -18,7 +18,7 @@ export function Footer({ settings }: { settings: SiteSettings | null }) {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16 grid sm:grid-cols-2 lg:grid-cols-4 gap-10">
         <div>
           <h3 className="font-headline text-lg mb-4">
-            {settings?.businessName || "Cabinet Veterinaire Hammam Chatt"}
+            {settings?.businessName || "Cabinet Veterinaire Hammam Chott"}
           </h3>
           {settings?.contactPhone && (
             <div className="flex items-center gap-2 mb-1">
@@ -37,7 +37,7 @@ export function Footer({ settings }: { settings: SiteSettings | null }) {
         </div>
 
         <div>
-          <h3 className="font-headline text-lg mb-4">Useful Links</h3>
+          <h3 className="font-headline text-lg mb-4">Liens utiles</h3>
           <ul className="space-y-2">
             {USEFUL_LINKS.map((l) => (
               <li key={l.href}>
@@ -53,7 +53,7 @@ export function Footer({ settings }: { settings: SiteSettings | null }) {
         </div>
 
         <div>
-          <h3 className="font-headline text-lg mb-4">Service Areas</h3>
+          <h3 className="font-headline text-lg mb-4">Accès facile depuis</h3>
           <ul className="space-y-2">
             {settings?.serviceAreas?.map((area) => (
               <li key={area} className="text-sm opacity-80">
@@ -65,15 +65,14 @@ export function Footer({ settings }: { settings: SiteSettings | null }) {
         <div className="relative h-full w-full">
           <Image
             src="/assets/petillusration/pets19PNG.png"
-            alt="Cabinet Veterinaire Hammam Chatt Logo"
+            alt="Cabinet Veterinaire Hammam Chott Logo"
             fill
           />
         </div>
       </div>
 
       <div className="border-t border-almond/10 py-6 text-center text-xs opacity-60">
-        © {year} {settings?.businessName || "PET VET — Clinique Vétérinaire"}.
-        Tous droits réservés.
+        © {year} {settings?.businessName}. Tous droits réservés.
       </div>
     </footer>
   );

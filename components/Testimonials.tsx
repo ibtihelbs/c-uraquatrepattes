@@ -45,7 +45,7 @@ export function Testimonials() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
         <div className="max-w-2xl mx-auto text-center mb-12">
           <h2 className="uppercase leading-none tracking-tight text-[clamp(30px,8vw,48px)] text-marine mb-4">
-            Adorés par les propriétaires d&apos;animaux de tout Hammam-Lif
+            Adorés par les propriétaires d&apos;animaux de tout Hammam-chott
           </h2>
           <p className="text-ink/70">
             Ils nous ont fait confiance pour leurs compagnons — voici ce
