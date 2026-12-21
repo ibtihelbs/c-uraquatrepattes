@@ -54,7 +54,7 @@ export function Header({ settings }: { settings: SiteSettings | null }) {
               href={`tel:${phone.replace(/\s+/g, "")}`}
               onClick={trackCallClick}
               className="hidden sm:inline-flex items-center gap-2 text-sm font-semibold text-marine hover:text-terracotta transition-colors"
-              aria-label={`Appeler PET VET au ${phone}`}
+              aria-label={`Appeler Coeur à Quatre Pattes au ${phone}`}
             >
               <PhoneIcon />
               {phone}

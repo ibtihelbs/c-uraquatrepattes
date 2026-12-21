@@ -7,7 +7,10 @@ export function Hero({ settings }: { settings: SiteSettings | null }) {
   const heroUrl =
     urlFor(settings?.heroImage?.asset)?.width(1400).url() || heroImageFallback;
   const phone = settings?.contactPhone;
-
+  const waNumber = phone?.startsWith("216") ? phone : `216${phone}`;
+  const waMessage = encodeURIComponent(
+    "Bonjour, je souhaite prendre rendez-vous ou poser une question concernant mon animal.",
+  );
   return (
     <section id="home" className="relative">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12 lg:py-20 grid lg:grid-cols-2 gap-10 items-center">
@@ -32,12 +35,22 @@ export function Hero({ settings }: { settings: SiteSettings | null }) {
               {settings?.heroPrimaryCtaLabel || "Prendre rendez-vous"}
             </a> */}
             {phone && (
-              <a
-                href={`tel:${phone.replace(/\s+/g, "")}`}
-                className="inline-flex items-center justify-center rounded-brand border-2 bg-wine px-8 py-4 font-semibold text-write hover:bg-marine hover:text-almond transition-colors"
-              >
-                {settings?.heroSecondaryCtaLabel || "Appelez-nous"}
-              </a>
+              <>
+                <a
+                  href={`tel:${phone.replace(/\s+/g, "")}`}
+                  className="inline-flex items-center justify-center rounded-brand border-2 bg-wine px-8 py-4 font-semibold text-write hover:bg-marine hover:text-almond transition-colors"
+                >
+                  {settings?.heroSecondaryCtaLabel || "Appelez-nous"}
+                </a>
+                <a
+                  href={`https://wa.me${waNumber}?text=${waMessage}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center gap-2 rounded-brand border-2 border-marine px-8 py-4 font-semibold text-marine hover:bg-marine hover:text-almond transition-colors"
+                >
+                  {settings?.heroSecondaryCtaLabel || "WhatsApp"}
+                </a>
+              </>
             )}
           </div>
         </div>
@@ -47,7 +60,7 @@ export function Hero({ settings }: { settings: SiteSettings | null }) {
             src={heroUrl}
             alt={
               settings?.heroImage?.alt ||
-              "Clinique vétérinaire PET VET à Hammam-Lif"
+              "cabinet vétérinaire Coeur à Quatre Pattes à Hammam-chott"
             }
             fill
             priority

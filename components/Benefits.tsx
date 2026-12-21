@@ -24,7 +24,7 @@ export function Benefits({
       <div className="max-w-2xl mx-auto text-center mb-12">
         <h2 className="uppercase leading-none tracking-tight text-[clamp(30px,8vw,48px)] text-marine mb-4">
           {settings?.benefitsHeading ||
-            "Pourquoi les propriétaires d'animaux de Hammam-Lif nous font confiance"}
+            "Pourquoi les propriétaires d'animaux de Hammam-chott nous font confiance"}
         </h2>
       </div>
 

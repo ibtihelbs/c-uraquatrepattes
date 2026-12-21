@@ -48,7 +48,9 @@ export async function POST(request: Request) {
     const subject = `Nouvelle demande de rendez-vous — ${firstName} ${lastName}`;
 
     const { error } = await resend.emails.send({
-      from: process.env.CONTACT_FROM_EMAIL || "PET VET <onboarding@resend.dev>",
+      from:
+        process.env.CONTACT_FROM_EMAIL ||
+        "Coeur à Quatre Pattes <onboarding@resend.dev>",
       to: toEmail,
       replyTo: email,
       subject,
