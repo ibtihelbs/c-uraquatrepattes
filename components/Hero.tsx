@@ -38,7 +38,7 @@ export function Hero({ settings }: { settings: SiteSettings | null }) {
               <>
                 <a
                   href={`tel:${phone.replace(/\s+/g, "")}`}
-                  className="inline-flex items-center justify-center rounded-brand border-2 bg-wine px-8 py-4 font-semibold text-write hover:bg-marine hover:text-almond transition-colors"
+                  className="inline-flex items-center justify-center rounded-brand border-2 bg-wine px-8 py-4 font-semibold text-white hover:bg-marine hover:text-almond transition-colors"
                 >
                   {settings?.heroSecondaryCtaLabel || "Appelez-nous"}
                 </a>
