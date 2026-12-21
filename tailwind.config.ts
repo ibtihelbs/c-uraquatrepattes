@@ -9,7 +9,7 @@ const config: Config = {
         marine: { DEFAULT: "#145345", 75: "#4A9CAF" },
 
         // Mapped to: Coral / Soft Orange (Accent) & Lighter Coral
-        wine: { DEFAULT: "#6B3FA0", 75: "#FB923C" },
+        wine: { DEFAULT: "#6B3FA0", 75: "#885ABE " },
 
         // Mapped to: Deep Charcoal (Text) & Lighter Muted Text
         ink: { DEFAULT: "#1E2926", 75: "#145345" },
